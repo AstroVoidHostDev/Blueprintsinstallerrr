@@ -25,6 +25,7 @@ fi
 
 # ===== Blueprint List =====
 BLUEPRINTS=(
+nebula
 huxregister
 snowflakes
 versionchanger
